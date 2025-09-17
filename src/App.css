@@ -1,0 +1,82 @@
+.App {
+  text-align: center;
+  padding: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url(emojiback.jpg);  /* ✅ Works from public folder */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Make sure the body covers the entire screen */
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Apply the background image to the whole page */
+body {
+  background-image: url(emojiback.jpg); /* public folder */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* keeps it fixed while scrolling */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* App container */
+.App {
+  text-align: center;
+  padding: 40px;
+  min-height: 50%; /* ensures it takes full height */
+  background: rgba(121, 198, 211, 0.8); /* optional white overlay for readability */
+  border-radius: 12px;
+  background-color: rgb(228, 174, 127);
+  display: inline-block;
+  margin: auto;
+}
+
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.search-input {
+  padding: 10px;
+  width: 280px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.search-input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+.search-btn {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  background: #007bff;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.search-btn:hover {
+  background: #0056b3;
+}
+
+p {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #555;
+}
