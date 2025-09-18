@@ -32,7 +32,7 @@ body {
   min-height: 50%; /* ensures it takes full height */
   background: rgba(121, 198, 211, 0.8); /* optional white overlay for readability */
   border-radius: 12px;
-  background-color: rgb(228, 174, 127);
+  background-color: rgb(190, 255, 239);
   display: inline-block;
   margin: auto;
 }
@@ -64,7 +64,7 @@ h1 {
   padding: 10px 15px;
   border-radius: 8px;
   border: none;
-  background: #007bff;
+  background: #24659ab6;
   color: white;
   font-size: 1rem;
   cursor: pointer;
